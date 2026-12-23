@@ -1,4 +1,4 @@
-<img src="assets/header.png" alt="Tim Krisch — full-stack software engineer and founder" width="100%">
+<img src="assets/header2.png" alt="Tim Krisch — full-stack software engineer and founder" width="100%">
 
 I'm a software engineer and founder based in Germany, building and operating production applications across web, mobile, AI and cloud infrastructure.
 
