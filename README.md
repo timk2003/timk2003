@@ -86,6 +86,7 @@ I contribute through technical code reviews, regression analysis, reproducible t
 - [#1022](https://github.com/tensorpass/aiconnect/pull/1022) — URL parsing and browser compatibility.
 - [#1023](https://github.com/tensorpass/aiconnect/pull/1023) — Web Components configuration, CSS behavior and end-to-end regression coverage.
 - [#1190](https://github.com/tensorpass/aiconnect/pull/1190) — PDF scan classification, image allocation limits and document-processing regressions.
+- [#1199](https://github.com/tensorpass/aiconnect/pull/1199) — CSV parsing, character encoding compatibility and Windows Excel interoperability.
 
 My review workflow includes independent verification, base-versus-head comparisons, browser testing, reproducible fixtures and test mutation checks. I use AI-assisted engineering tools and disclose their involvement in my reviews.
 
